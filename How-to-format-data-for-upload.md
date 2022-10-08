@@ -1,5 +1,3 @@
-# Data Standardisation
-
 One of the major aims of the GRBSN webtool is to make all of the data for GRB-SNe available in one location. Key to this is the conversion of all of the data into a common format. This format is described in this readme for the benefit of the end users.
 
 # How to standardise your data for upload to the webtool
