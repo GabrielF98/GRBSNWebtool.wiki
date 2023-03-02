@@ -142,7 +142,8 @@ for j, energy in enumerate(energies):
     obs_times = xray.loc[(xray['energy_range']==energy) & (xray['flux_limit']!=1)]['time']
     
     # Plotting
-    plt.plot(obs_times, observations, label=str(energy), marker='o', linestyle='', color=colours[j%7])
+    plt.plot(obs_times, observations, label=str(energy), marker='o', 
+                                               linestyle='', color=colours[j%7])
     plt.errorbar(obs_times, observations, errors, linestyle='', color=colours[j%7], marker='')
     plt.plot(limit_times, upper_limits, marker='v', linestyle='', color=colours[j%7])
 
