@@ -91,7 +91,8 @@ for j, freq in enumerate(freqs):
     obs_times = radio.loc[(radio['freq']==freq) & (radio['flux_density_limit']!=1)]['time']
     
     # Plotting
-    plt.plot(obs_times, observations, label=str(freq)+'GHz', marker='o', linestyle='', color=colours[j%7])
+    plt.plot(obs_times, observations, label=str(freq)+'GHz', marker='o', 
+                                        linestyle='', color=colours[j%7])
     plt.errorbar(obs_times, observations, errors, linestyle='', color=colours[j%7], marker='')
     plt.plot(limit_times, upper_limits, marker='v', linestyle='', color=colours[j%7])
 
