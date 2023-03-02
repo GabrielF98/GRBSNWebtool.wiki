@@ -53,4 +53,10 @@ plt.xlim([0.06, 150])
 plt.tick_params(which="minor", axis="x", direction="in")
 plt.tick_params(which="major", axis="x", direction="in")
 plt.tick_params(which="major", axis="y", direction="in")
+
+plt.show()
 ```
+
+You should see the following output:
+
+![SN2020bvcOptical](https://user-images.githubusercontent.com/72733933/222423278-27fb8800-e8f3-4aa7-be6c-4606d23a1f47.png)
