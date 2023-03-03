@@ -1,14 +1,10 @@
-# Imports needed
-We use pandas to parse the webtool data:
-```
-import pandas as pd
-import matplotlib.pyplot as plt
-```
-
 # Optical Data
 This shows you how to generate a magnitude vs time plot.
 
 ```
+import pandas as pd
+import matplotlib.pyplot as plt
+
 # Select the optical master file and import it
 optical = pd.read_csv('SN2020bvc_Optical_Master.txt', sep='\t')
 
@@ -66,6 +62,9 @@ You should see the following output:
 This shows you how you can generate a flux density vs time plot.
 
 ```
+import pandas as pd
+import matplotlib.pyplot as plt
+
 # Select the radio master file and import it.
 radio = pd.read_csv('SN2020bvc_Radio_Master.txt', sep='\t')
 
@@ -117,6 +116,9 @@ You should see the following output:
 # X-rays
 
 ```
+import pandas as pd
+import matplotlib.pyplot as plt
+
 # Select the X-ray master file and load it.
 xray = pd.read_csv('SN2020bvc_Xray_Master.txt', sep='\t')
 
@@ -164,3 +166,45 @@ You should see the following output:
 
 ![SN2020bvcXray](https://user-images.githubusercontent.com/72733933/222424234-7860792d-0a38-4c29-8b35-87187c3d82a0.png)
 
+# Spectra
+
+```
+from scipy.interpolate import interp1d
+import numpy as np
+
+# Select the Spectra master file and load it.
+spectra = pd.read_csv('SN2020bvc_Spectra_Master.txt', sep='\t')
+spectra.head()
+
+# Select the epochs
+epochs = list(set(list(spectra['time'])))
+
+for j, epoch in enumerate(epochs):
+    # Use pandas to select the points that correspond to the desired energy range.
+    # Use pandas to select the observation times and values.
+    flux = spectra.loc[(spectra['time']==epoch)]['flux']
+    rest_wavelength = spectra.loc[(spectra['time']==epoch)]['rest_wavelength']
+    
+    # Scale the flux using the flux at 5000A.
+    scaled_spectrum = spectra.loc[spectra['time'] == float(epoch)]
+    flux = scaled_spectrum['flux']/(interp1d(scaled_spectrum['rest_wavelength'], scaled_spectrum['flux']))(np.array([5000]))
+    
+    
+    # Plotting
+    plt.plot(rest_wavelength, flux, label=str(np.round(float(epoch), 2))+' days', marker='', linestyle='-', color=colours[j%7])
+
+# Make it look good.
+plt.xlabel('Restframe Wavelength [Angstroms]')
+plt.ylabel('Flux')
+plt.legend()
+plt.tick_params(which="minor", axis="x", direction="in")
+plt.tick_params(which="major", axis="x", direction="in")
+plt.tick_params(which="major", axis="y", direction="in")
+plt.xlim([400, 10500])
+
+plt.show()
+```
+
+You should see the following output:
+
+![SN2020bvc_Spectra](https://user-images.githubusercontent.com/72733933/222801020-fa122404-7d12-404f-a299-646f22fab2e4.png)
