@@ -179,6 +179,9 @@ spectra.head()
 # Select the epochs
 epochs = list(set(list(spectra['time'])))
 
+# Choose colours for the plots
+colours = ["#D81B60","#1E88E5","#FFC107","#004D40", "#6661B9", "#9F48E1", "#444297"]
+
 for j, epoch in enumerate(epochs):
     # Use pandas to select the points that correspond to the desired energy range.
     # Use pandas to select the observation times and values.
