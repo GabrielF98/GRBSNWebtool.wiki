@@ -19,6 +19,19 @@ Suspected GRB-SN associations may also appear in the tool, with their addition b
 In the case of orphan GRBs, in which the Ic-BL is discovered prior to the GRB, it is possible that no GCN will be issued. In this case a new Ic-BL SN will likely be reported to TNS, which will motivate follow-up observations to search for signatures of a GRB in X-ray or Radio. Such associations may only be added to the webtool once a refereed paper appears on NASA ADS. In these instances the GRBSN webtool will be reliant on the community flagging missing events on the tool. For this reason it was important to make it easy to report issues via GitHub.
 
 # Photometry / Spectroscopy 
+This section includes observational data in Radio, Optical and X-rays. The sources of these data include:
+* Peer reviewed articles found via an extensive NASA ADS search.
+* Open Supernova Catalogue ([Guillochon et al., 2017](https://www.sciencedirect.com/science/article/pii/S2213133725000277?via%3Dihub#b37)) (OpenSN) - the public facing website no longer exists.
+* Swift/XRT lightcurve [repository](https://www.swift.ac.uk/xrt_curves/) ([Evans et al., 2007](https://www.sciencedirect.com/science/article/pii/S2213133725000277?via%3Dihub#b26), [Evans et al., 2009](https://www.sciencedirect.com/science/article/pii/S2213133725000277?via%3Dihub#b25))
+* The [Weizmann Interactive Supernova Data Repository](https://www.wiserep.org) (WISeREP)
+
+The downloaded GRB-SN observations are organised into folders for each event (e.g. GRB980425-SN1998bw). These folders are contained in the "SourceData" folder of the GRBSN webtool. Each folder contain the observation data as text files. These files are formatted as described in 
+
+In the case of manually gathered data, these data are stored in a tab-separated text file format, which is described in the next section. 
+
+For the optical spectra and photometry obtained through the OpenSN API, the json format provided by this tool has been retained. Similarly, the X-ray data sourced from the Swift/XRT lightcurve retains its own custom file format.
+
+A YAML file containing the citation information for these observation files is also stored in this folder. A example file can be found in [Appendix B of our paper](https://www.sciencedirect.com/science/article/pii/S2213133725000277?via%3Dihub#appB). This text file also lists the type of observation (Optical, NIR, UV, X-ray, Radio, Spectra etc.) and the time period covered by the observation (Early: prior to day 15 of the event, Late: Post day 15 of the event). Some of these categories were mainly used during data gathering but may be of interest to some users.
 
 # Metadata
 This type of data includes redshift, isotropic energy, duration of the events etc.
