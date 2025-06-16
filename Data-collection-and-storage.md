@@ -17,3 +17,10 @@ Now that a comprehensive list has been gathered for historical GRB-SNe, modern G
 Suspected GRB-SN associations may also appear in the tool, with their addition based on GCN Circulars where evidence for a supernova has been reported. To alert users to the unconfirmed nature of these events, the webtool presents a warning at the top of these pages. Additionally the database features a notes column which labels these as associations based solely on GCNs. This will allow users to exclude these unpublished associations from their research if they wish.
 
 In the case of orphan GRBs, in which the Ic-BL is discovered prior to the GRB, it is possible that no GCN will be issued. In this case a new Ic-BL SN will likely be reported to TNS, which will motivate follow-up observations to search for signatures of a GRB in X-ray or Radio. Such associations may only be added to the webtool once a refereed paper appears on NASA ADS. In these instances the GRBSN webtool will be reliant on the community flagging missing events on the tool. For this reason it was important to make it easy to report issues via GitHub.
+
+# Photometry / Spectroscopy 
+
+# Metadata
+This type of data includes redshift, isotropic energy, duration of the events etc.
+
+
