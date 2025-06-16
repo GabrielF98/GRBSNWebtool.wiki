@@ -18,14 +18,8 @@ A template README.yaml can be found at https://github.com/GabrielF98/GRBSNWebtoo
 
 This file is also viewable as a procedurally generated markdown document on GitHub (README.md).
 
-## Open SN JSON files
-Note that in the case of optical spectra and photometry obtained through the OpenSN API, the json format provided by this tool has been retained. We will convert these filetypes in time.
-
-## Swift XRT lightcurve files
-X-ray data sourced from the Swift/XRT lightcurve repository retains its own custom file format.
-
 ## Tab-separated-values files
-The original observation files sourced from the literature were first converted into a tab-separated values format described below. This step had to be carried out manually due to the diversity of file types and contents.
+The original observation files sourced from the literature have been converted into the tab-separated values format described here. This step had to be carried out manually due to the diversity of file types and contents. **If you are uploading your own observations to the GRBSN webtool, they should be in this format**.
 
 ### Filenames
 The filename should contain the name of the GRB, name of the SN and the type of data in the file. For example: GRB030329-SN2003dh_Radio.txt
@@ -300,6 +294,12 @@ Time should always appear in all files. Sometimes the date will also appear.
     * `F702W`
     * `F814W`
     * `F850LP`
+
+## Open SN JSON files
+Note that in the case of optical spectra and photometry obtained through the OpenSN API, the json format provided by this tool has been retained. We will convert these filetypes in time.
+
+## Swift XRT lightcurve files
+X-ray data sourced from the Swift/XRT lightcurve repository retains its own custom file format.
 
 # Metadata
 
