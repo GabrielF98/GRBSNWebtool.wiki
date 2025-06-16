@@ -47,16 +47,20 @@ If a 'd' precedes a column name, e.g. `dmag`, this is an error column for the re
 
 If '_limit' comes after a column name, e.g. `mag_limit`, this is a limit column for the relevant datatype. Is the data an upper limit (1), not a limit (0) or a lower limit (-1). Added by the plotfuncs.py code. 
 
-### File Headers
-The following keywords appear in the headers of the webtool files. Not all keywords appear in all master files. They only appear if
-the original data fits into one of these categories. The list is organised by category, then column, 
-then the associated unit columns and units. 
+### Column names
+The following keywords appear as column names in the tab-separated values files. Not all keywords appear in all files, a keyword only appears if the original data required this keyword.
+
+There are five major column types: data columns, e.g. `mag` for magnitude; type columns, e.g. `mag_type` - apparent/absolute; unit columns, e.g. `mag_unit`; error columns, e.g. `dmag`; and boolean flag columns, e.g. `extinction_corrected`. 
+
+**All files must contain the `time` column, along with at least one data column and any associated columns.**
+
+While column names may differ between files with different data types (Radio, Optical, X-ray, Spectra), all observational data within these types has been cast into the same format, with conversions performed where necessary.
 
 #### Common keywords
 These keywords might appear in any file. 
 
 ##### Dates and Times
-Time should always appear in all files. Sometimes the date will also appear. 
+Time should always appear in all files. The time column holds the elapsed observer time since the explosion. Where data have been published with reference to the date of observation, the time column has been computed from the explosion epoch and the observation date, without accounting for redshift. For GRB-SNe the explosion epoch is the trigger time of the GRB, whereas for an orphan-GRB, the explosion time of the SN is used. In a future update to the tool, it will be possible to toggle rest-frame times for all events, however currently no such changes have been made to the times as provided in the source material. This is in part due to issues in confirming which times are already quoted in the rest frame.
 
   * `date` The date of observation. 
   
