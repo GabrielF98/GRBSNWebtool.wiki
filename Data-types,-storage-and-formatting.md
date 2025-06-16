@@ -9,13 +9,6 @@ This data-type includes observational data in Radio, Optical and X-rays. The sou
 * Swift/XRT lightcurve [repository](https://www.swift.ac.uk/xrt_curves/) ([Evans et al., 2007](https://www.sciencedirect.com/science/article/pii/S2213133725000277?via%3Dihub#b26), [Evans et al., 2009](https://www.sciencedirect.com/science/article/pii/S2213133725000277?via%3Dihub#b25))
 * The [Weizmann Interactive Supernova Data Repository](https://www.wiserep.org) (WISeREP)
 
-## README.yaml
-A README YAML file was created for each GRB-SN during the standardisation process to provide a link between the tab-separated values files and any metadata or notes that were associated with the downloaded data or its processing. This may include notes about observing conditions and instruments used, a link to the source publication and information about the type of data contained in each observation file for the GRB-SN. This text file also lists the type of observation (Optical, NIR, UV, X-ray, Radio, Spectra etc.) and the time period covered by the observation (Early: prior to day 15 of the event, Late: Post day 15 of the event).
-
-A template README.yaml can be found at https://github.com/GabrielF98/GRBSNWebtool/blob/master/observation_info.yaml.
-
-This file is also viewable as a procedurally generated markdown document on GitHub (README.md).
-
 ## Tab-separated-values files
 The original observation files sourced from the literature have been converted into the tab-separated values format described here. This step had to be carried out manually due to the diversity of file types and contents. **If you are uploading your own observations to the GRBSN webtool, they should be in this format**.
 
@@ -292,6 +285,13 @@ Time should always appear in all files. Sometimes the date will also appear.
     * `F702W`
     * `F814W`
     * `F850LP`
+
+## README.yaml
+A README YAML file was created for each GRB-SN during the standardisation process to provide a link between the tab-separated values files and any metadata or notes that were associated with the downloaded data or its processing. This may include notes about observing conditions and instruments used, a link to the source publication and information about the type of data contained in each observation file for the GRB-SN. This text file also lists the type of observation (Optical, NIR, UV, X-ray, Radio, Spectra etc.) and the time period covered by the observation (Early: prior to day 15 of the event, Late: Post day 15 of the event).
+
+A template README.yaml can be found at https://github.com/GabrielF98/GRBSNWebtool/blob/master/observation_info.yaml.
+
+This file is also viewable as a procedurally generated markdown document on GitHub (README.md).
 
 ## Open SN JSON files
 Note that in the case of optical spectra and photometry obtained through the OpenSN API, the json format provided by this tool has been retained. We will convert these filetypes in time.
