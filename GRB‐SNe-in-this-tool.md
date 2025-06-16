@@ -1,3 +1,5 @@
+The majority of the GRB-SN associations in the tool have been confirmed in peer reviewed journals. We have downloaded and formatted the data presented in these publications, and presented it on the website of the GRBSN webtool. 
+
 To identify historical GRB-SNe we started from published lists of these events, in particular [Cano et al. (2017)](https://www.sciencedirect.com/science/article/pii/S2213133725000277?via%3Dihub#b13). 
 
 We also searched online repositories which list type Ic-BL SNe and GRB-SNe. These sources included:
