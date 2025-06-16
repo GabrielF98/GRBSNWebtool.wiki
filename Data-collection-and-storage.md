@@ -25,11 +25,9 @@ This section includes observational data in Radio, Optical and X-rays. The sourc
 * Swift/XRT lightcurve [repository](https://www.swift.ac.uk/xrt_curves/) ([Evans et al., 2007](https://www.sciencedirect.com/science/article/pii/S2213133725000277?via%3Dihub#b26), [Evans et al., 2009](https://www.sciencedirect.com/science/article/pii/S2213133725000277?via%3Dihub#b25))
 * The [Weizmann Interactive Supernova Data Repository](https://www.wiserep.org) (WISeREP)
 
-The downloaded GRB-SN observations are organised into folders for each event (e.g. GRB980425-SN1998bw). These folders are contained in the "SourceData" folder of the GRBSN webtool. Each folder contain the observation data as text files. These files are formatted as described in 
+The downloaded GRB-SN observations are organised into folders for each event (e.g. GRB980425-SN1998bw). These folders are contained in the "SourceData" folder of the GRBSN webtool. Each folder contain the observation data as text files. These files are formatted as described in https://github.com/GabrielF98/GRBSNWebtool/wiki/Data-format
 
-In the case of manually gathered data, these data are stored in a tab-separated text file format, which is described in the next section. 
-
-For the optical spectra and photometry obtained through the OpenSN API, the json format provided by this tool has been retained. Similarly, the X-ray data sourced from the Swift/XRT lightcurve retains its own custom file format.
+Note that in the case of optical spectra and photometry obtained through the OpenSN API, the json format provided by this tool has been retained. Similarly, the X-ray data sourced from the Swift/XRT lightcurve repository retains its own custom file format.
 
 A YAML file containing the citation information for these observation files is also stored in this folder. A example file can be found in [Appendix B of our paper](https://www.sciencedirect.com/science/article/pii/S2213133725000277?via%3Dihub#appB). This text file also lists the type of observation (Optical, NIR, UV, X-ray, Radio, Spectra etc.) and the time period covered by the observation (Early: prior to day 15 of the event, Late: Post day 15 of the event). Some of these categories were mainly used during data gathering but may be of interest to some users.
 
