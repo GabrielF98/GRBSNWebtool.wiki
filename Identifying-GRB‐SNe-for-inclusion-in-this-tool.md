@@ -1,1 +1,16 @@
-Test
+To identify historical GRB-SNe we started from published lists of these events, in particular [Cano et al. (2017)](https://www.sciencedirect.com/science/article/pii/S2213133725000277?via%3Dihub#b13). 
+
+We also searched online repositories which list type Ic-BL SNe and GRB-SNe. These sources included:
+
+*  The [Transient Name Server](https://www.wis-tns.org) (TNS)
+*  The Swift XRT Catalogue ([Evans et al., 2009](https://www.sciencedirect.com/science/article/pii/S2213133725000277?via%3Dihub#b25), [Evans et al., 2007](https://www.sciencedirect.com/science/article/pii/S2213133725000277?via%3Dihub#b26))
+* [General Coordinates Network Circulars](https://gcn.nasa.gov/circulars) (GCNs)
+*  The [GRBSpec](http://grbspec.eu) webtool ([de Ugarte Postigo et al., 2014b](https://www.sciencedirect.com/science/article/pii/S2213133725000277?via%3Dihub#b20))
+
+GRBs and SNe on these lists were cross-referenced by redshift and coordinates to identify associations. These associations were then confirmed by searching for peer-reviewed papers on NASA ADS. 
+
+Now that a comprehensive list has been gathered for historical GRB-SNe, modern GRB-SNe will be added to the tool as they are confirmed. In some cases (particularly for new GRB-SNe), there may be no published papers available for a particular event. To keep the community informed in such cases, we cite the relevant General Coordinates Network (GCN) Circular for the given event.
+
+Suspected GRB-SN associations may also appear in the tool, with their addition based on GCN Circulars where evidence for a supernova has been reported. To alert users to the unconfirmed nature of these events, the webtool presents a warning at the top of these pages. Additionally the database features a notes column which labels these as associations based solely on GCNs. This will allow users to exclude these unpublished associations from their research if they wish.
+
+In the case of orphan GRBs, in which the Ic-BL is discovered prior to the GRB, it is possible that no GCN will be issued. In this case a new Ic-BL SN will likely be reported to TNS, which will motivate follow-up observations to search for signatures of a GRB in X-ray or Radio. Such associations may only be added to the webtool once a refereed paper appears on NASA ADS. In these instances the GRBSN webtool will be reliant on the community flagging missing events on the tool. For this reason it was important to make it easy to report issues via GitHub.
