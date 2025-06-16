@@ -55,8 +55,7 @@ then the associated unit columns and units.
 #### Common keywords
 These keywords might appear in any file. 
 
-##### Dates and Times
-
+##### Dates and Times
 Time should always appear in all files. Sometimes the date will also appear. 
 
   * `date` The date of observation. 
@@ -104,7 +103,7 @@ Time should always appear in all files. Sometimes the date will also appear.
     * `event` For times given in the rest frame of the event.
     * `observer` For times given in the rest frame of the observer. 
 
-***Miscellaneous***
+##### Miscellaneous
 * `integration` The duration of the observation. The default unit is seconds. This may have been converted from an exposure column in the original file. 
 
 * `integration_unit` The units for the integration time. Standard time units will be used. 
