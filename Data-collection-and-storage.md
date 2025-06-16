@@ -23,4 +23,14 @@ In the case of orphan GRBs, in which the Ic-BL is discovered prior to the GRB, i
 # Metadata
 This type of data includes redshift, isotropic energy, duration of the events etc.
 
+The metadata are stored in an SQL database, which is accessed by the webtool using the sqlite3 Python library. This database is split into three sub-tables. 
 
+The main table contains data that was gathered from refereed papers using the NASA ADS for each association. This includes measurements such as the isotropic energy, redshift, T90, ejecta mass, nickel mass and more. 
+
+The second table contains the peak magnitudes of the supernovae, both absolute and apparent, again gathered from the refereed papers found through the NASA ADS repository. 
+
+The third table contains coordinate and trigger time/start time information. The data were taken from the Swift telescope website, GCNs, and from refereed papers. 
+
+All tables list the uncertainties of the parameters where available. It should be noted that no alteration to the quantities gathered from the literature has been made, and it should not be assumed that all quantities of a particular type were computed based on similar assumptions. If required, detailed calculations of these parameters can often be found in the relevant publications, which are linked in the SQL database.
+
+Within the database there are multiple entries for each GRB-SN association. This arose as a natural consequence of gathering the data, as multiple papers exist for each event, each with different methods resulting in slightly different values for the same quantity. All data gathered from these papers is displayed in the webtool, in order to present a full and nuanced overview of each association. Thus, some tables in the webtool show multiple values for a parameter. Once data is downloaded it is relatively simple for the user to deal with these multiple values.
