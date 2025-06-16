@@ -27,8 +27,6 @@ X-ray data sourced from the Swift/XRT lightcurve repository retains its own cust
 ## Tab-separated-values files
 The original observation files sourced from the literature were first converted into a tab-separated values format described below. This step had to be carried out manually due to the diversity of file types and contents.
 
-
-
 ### Filenames
 The filename should contain the name of the GRB, name of the SN and the type of data in the file. For example: GRB030329-SN2003dh_Radio.txt
 
