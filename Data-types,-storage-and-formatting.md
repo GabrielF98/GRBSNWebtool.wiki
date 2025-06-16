@@ -60,7 +60,11 @@ While column names may differ between files with different data types (Radio, Op
 These keywords might appear in any file. 
 
 ##### Dates and Times
-Time should always appear in all files. The time column holds the elapsed observer time since the explosion. Where data have been published with reference to the date of observation, the time column has been computed from the explosion epoch and the observation date, without accounting for redshift. For GRB-SNe the explosion epoch is the trigger time of the GRB, whereas for an orphan-GRB, the explosion time of the SN is used. In a future update to the tool, it will be possible to toggle rest-frame times for all events, however currently no such changes have been made to the times as provided in the source material. This is in part due to issues in confirming which times are already quoted in the rest frame.
+`time` should always appear in all files. The time column holds the elapsed observer time since the explosion. 
+
+Where data have been published with reference to the date of observation, the `time` column has been computed from the explosion epoch and the observation date, without accounting for redshift. For GRB-SNe the explosion epoch is the trigger time of the GRB, whereas for an orphan-GRB, the explosion time of the SN is used. 
+
+In a future update to the tool, it will be possible to toggle rest-frame times for all events, however currently no such changes have been made to the times as provided in the source material. This is in part due to issues in confirming which times are already quoted in the rest frame.
 
   * `date` The date of observation. 
   
