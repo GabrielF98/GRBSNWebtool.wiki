@@ -282,8 +282,3 @@ Time should always appear in all files. Sometimes the date will also appear.
 # Metadata
 
 
-# Filenames
-
-
-# Formatting
-
