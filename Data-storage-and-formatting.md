@@ -2,7 +2,7 @@ One of the major aims of the GRBSN webtool is to make all of the data for GRB-SN
 
 # Observation-based data
 
-## Tab-separated values files
+## Tab-separated-values files
 
 ### Filenames
 The filename should contain the name of the GRB, name of the SN and the type of data in the file. For example: GRB030329-SN2003dh_Radio.txt
