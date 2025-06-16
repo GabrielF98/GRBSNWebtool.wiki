@@ -1,8 +1,10 @@
-# Data Standardisation
+One of the major aims of the GRBSN webtool is to make all of the data for GRB-SNe available in one location. Key to this is the conversion of all of the data into a common format. This format is described here.
 
-One of the major aims of the GRBSN webtool is to make all of the data for GRB-SNe available in one location. Key to this is the conversion of all of the data into a common format. This format is described in this readme for the benefit of the end users.
+# Observation-based data
 
-# Filenames
+## Tab-separated values files
+
+### Filenames
 The filename should contain the name of the GRB, name of the SN and the type of data in the file. For example: GRB030329-SN2003dh_Radio.txt
 
 All filenames should contain one of the following tags:
@@ -21,7 +23,7 @@ In the case of a filename with multiple tags, each tag should be separated by an
 
 If there are several files in the same wavelength, e.g. multiple optical files, an index should be added to each filename. For example: GRB030329-SN2003dh_Optical.txt, GRB030329-SN2003dh_Optical1.txt and GRB030329-SN2003dh_Optical2.txt.
 
-# Formatting
+### Data format
 The data should be converted to the format shown below. Here is an example file:
 
 ```
@@ -37,13 +39,13 @@ If a 'd' precedes a column name, e.g. `dmag`, this is an error column for the re
 
 If '_limit' comes after a column name, e.g. `mag_limit`, this is a limit column for the relevant datatype. Is the data an upper limit (1), not a limit (0) or a lower limit (-1). Added by the plotfuncs.py code. 
 
-# File Headers
+### File Headers
 The following keywords appear in the headers of the webtool files. Not all keywords appear in all master files. They only appear if
 the original data fits into one of these categories. The list is organised by category, then column, 
 then the associated unit columns and units. 
 
-### Common keywords
-Keywords that might appear in any file. 
+#### Common keywords
+These keywords might appear in any file. 
 
 ***Dates and Times***
 
@@ -111,7 +113,7 @@ Time should always appear in all files. Sometimes the date will also appear.
    * `dP` The duPont 2.5m telescope
    * `AAT` 
     
-### Spectra keywords
+#### Spectra keywords
 * `obs_wavelength` The observed wavelength of the observation. 
 
 * `rest_wavelength` The rest frame wavelength of the observation. Calculated by dividing the observed wavelength by 1+z, where z is the redshift. 
@@ -133,7 +135,7 @@ Time should always appear in all files. Sometimes the date will also appear.
 
 * `sky_flux` Sometimes measured when spectra are taken. It is in the same units as the flux of the source. 
 
-### Xray keywords
+#### X-ray keywords
 * `flux` The received flux of the source.
  
 * `flux unit`  The units used for the flux of the source. The options are:
@@ -156,7 +158,7 @@ Time should always appear in all files. Sometimes the date will also appear.
  
 * `N_H` The excess Galactic absorption. Default unit is `cm^-2`
 
-### Radio keywords
+#### Radio keywords
 * `freq` The frequency of the radio band. 
 
 * `freq_unit` The unit for the frequency of the radio band. The options are:
@@ -200,7 +202,7 @@ Time should always appear in all files. Sometimes the date will also appear.
 
 * `position_angle`  
 
-### Optical keywords 
+#### Optical keywords 
 * `mag` Magnitude of the source.
 
 * `dmag`/`dmag2` Error on the magnitude. `dmag2` represents a second error column used when there are assymmetric errors, in this case the first column is th e + error and the second is the - error.
@@ -276,3 +278,12 @@ Time should always appear in all files. Sometimes the date will also appear.
     * `F702W`
     * `F814W`
     * `F850LP`
+
+# Metadata
+
+
+# Filenames
+
+
+# Formatting
+
