@@ -1,8 +1,3 @@
-The majority of the GRB-SN associations in the tool have been confirmed in peer reviewed journals. We have downloaded and formatted the data presented in these publications, and presented it on the website of the GRBSN webtool.
-
-# Identifying GRB-SNe
-
-
 # Photometry / Spectroscopy 
 This section includes observational data in Radio, Optical and X-rays. The sources of these data include:
 * Peer reviewed articles found via an extensive NASA ADS search.
