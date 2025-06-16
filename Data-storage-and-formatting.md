@@ -2,7 +2,15 @@ One of the major aims of the GRBSN webtool is to make all of the data for GRB-SN
 
 # Observation-based data
 
+## README.yaml
+A README YAML file was created for each GRB-SN during the standardisation process to provide a link between the tab-separated values files and any metadata or notes that were associated with the downloaded data or its processing. This may include notes about observing conditions and instruments used, a link to the source publication and information about the type of data contained in each observation file for the GRB-SN. This file is also viewable as a procedurally generated markdown document on GitHub (README.md).
+
+A template README.yaml can be found at https://github.com/GabrielF98/GRBSNWebtool/blob/master/observation_info.yaml.
+
 ## Tab-separated-values files
+The original observation files sourced from the literature were first converted into a tab-separated values format described below. This step had to be carried out manually due to the diversity of file types and contents.
+
+
 
 ### Filenames
 The filename should contain the name of the GRB, name of the SN and the type of data in the file. For example: GRB030329-SN2003dh_Radio.txt
