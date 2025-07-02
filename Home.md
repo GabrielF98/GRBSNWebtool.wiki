@@ -2,7 +2,7 @@ Welcome to the GRBSN webtool wiki!
 
 This wiki contains lots of information about how we gathered the data, how the project works, how you can upload your observations, and how to download and use these data.
 
-# A note on GRB-SNe included in this webtool
+# A note on the GRB-SNe included in this webtool
 
 The majority of the GRB-SN associations in the tool have been confirmed in peer reviewed journals. We have downloaded and formatted the data presented in these publications, and presented it on the website of the GRBSN webtool. 
 
